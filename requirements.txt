@@ -1,0 +1,8 @@
+# Python dependencies for the analysis and plotting scripts.
+# Reference environment: Python 3.13.13 (Anaconda) on Windows 11 build 22631.
+numpy==2.4.5
+matplotlib==3.10.9
+# Required only by scripts/run_morris.py
+# [VERIFICAR] SALib was not present in the environment used for the other scripts.
+# Install it, record the resolved version here, and re-run run_morris.py.
+SALib>=1.5,<2.0

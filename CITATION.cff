@@ -1,0 +1,58 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite both the article and this deposit."
+title: >-
+  Three-Dimensional Monte Carlo Simulation of PHBV/TPU Blend Biodisintegration
+  under Composting Conditions: Percolation Regime and Composition-Selective
+  Collapse Kinetics — source code, data and reproduction scripts
+version: 1.0.0
+date-released: "2026-08-18"
+type: software
+license: MIT
+doi: 10.5281/zenodo.XXXXXXX
+repository-code: "https://doi.org/10.5281/zenodo.XXXXXXX"
+abstract: >-
+  Three-dimensional, voxel-based Monte Carlo framework for predicting the
+  biodisintegration kinetics of PHBV/TPU blends under ISO 20200 composting
+  conditions. Couples Monod-type microbial growth kinetics, cardinal-temperature
+  correction, biomass and moisture transport, RSA-generated blend morphology, a
+  percolation regime of the TPU phase and a composition-selective collapse
+  kinetics. Includes the reference experimental dataset, replicate and Morris
+  sensitivity analysis scripts, and figure-generation code.
+keywords:
+  - Monte Carlo simulation
+  - PHBV
+  - thermoplastic polyurethane
+  - biodisintegration
+  - composting
+  - percolation
+  - ISO 20200
+  - polyhydroxyalkanoates
+  - biodegradable polymers
+authors:
+  - family-names: "San Sebastian"
+    given-names: "Idoia"
+    email: "idoia.sansebastian@ehu.eus"
+    affiliation: >-
+      Department of Graphic Design and Engineering Projects, School of
+      Engineering of Bilbao, University of the Basque Country (UPV/EHU)
+    orcid: "https://orcid.org/0009-0003-1967-390X"
+  - family-names: "Erkizia"
+    given-names: "Gaizka"
+    affiliation: >-
+      Department of Graphic Design and Engineering Projects, School of
+      Engineering of Donostia, University of the Basque Country (UPV/EHU)
+    orcid: "https://orcid.org/0000-0001-7327-9688"
+preferred-citation:
+  type: article
+  title: >-
+    Three-Dimensional Monte Carlo Simulation of PHBV/TPU Blend Biodisintegration
+    under Composting Conditions: Percolation Regime and Composition-Selective
+    Collapse Kinetics
+  authors:
+    - family-names: "San Sebastian"
+      given-names: "Idoia"
+    - family-names: "Erkizia"
+      given-names: "Gaizka"
+  journal: "Polymers"
+  year: 2026
+  doi: "10.3390/polymXXXXXXX"
